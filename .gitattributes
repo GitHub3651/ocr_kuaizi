@@ -1,0 +1,3 @@
+# Git LFS 追踪大文件
+3rdparty.zip filter=lfs diff=lfs merge=lfs -text
+output.zip filter=lfs diff=lfs merge=lfs -text

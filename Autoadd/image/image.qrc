@@ -1,0 +1,27 @@
+<RCC>
+    <qresource prefix="/">
+        <file>1.png</file>
+        <file>2.png</file>
+        <file>3.png</file>
+        <file>4.png</file>
+        <file>5.png</file>
+        <file>6.png</file>
+        <file>8.png</file>
+        <file>10.png</file>
+        <file>11.png</file>
+        <file>background.png</file>
+        <file>close.png</file>
+        <file>delete.png</file>
+        <file>Img_Icon_camera3.ico</file>
+        <file>Img_Icon_database.ico</file>
+        <file>Img_Icon_image.ico</file>
+        <file>Img_Icon_qr.ico</file>
+        <file>Img_Icon_txt.ico</file>
+        <file>open.png</file>
+        <file>setting.png</file>
+        <file>Translate_CN.qm</file>
+        <file>Translate_EN.qm</file>
+        <file>12.png</file>
+        <file>13.png</file>
+    </qresource>
+</RCC>

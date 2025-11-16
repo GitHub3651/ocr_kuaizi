@@ -1,0 +1,64 @@
+# 忽略第三方库目录
+3rdparty/
+# 但保留压缩包用于 Git LFS
+!3rdparty.zip
+
+# 忽略输出目录
+output/
+# 但保留压缩包用于 Git LFS
+!output.zip
+
+# Qt 编译生成文件
+*.o
+*.obj
+*.pro.user
+*.pro.user.*
+.qmake.stash
+moc_*.cpp
+moc_*.h
+moc_predefs.h
+qrc_*.cpp
+qrc_*.obj
+ui_*.h
+*.qm
+Makefile
+Makefile.Debug
+Makefile.Release
+mocinclude.opt
+object_script.*.Debug
+object_script.*.Release
+
+# 可执行文件和库文件
+*.exe
+*.app
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.res
+
+# 调试文件
+*.pdb
+*.ilk
+*.exp
+
+# 编译目录
+debug/
+release/
+Debug/
+Release/
+
+# 资源文件（编译生成）
+*_resource.rc
+
+# 日志和临时文件
+log/
+MvSDKLog/
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
